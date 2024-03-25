@@ -5,6 +5,6 @@ Welcome to the Game2024 wiki!
 blah blah blah
 
 ## Pages ##
- - Aesthetics [[Aesthetics]]
- - task 2
- - task 3
+ - [[Aesthetics]]
+ - [[Design]]
+ - [[Coding Standards]]
