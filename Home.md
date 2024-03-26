@@ -1,19 +1,10 @@
-Welcome to the Game2024 wiki!
+# Game Description #
 
-#Game Description#
+> Game description 150 words balahlbkahsjabg;sjkdgb'dafg
 
-blah blah blah
+## Wiki Links ##
+- [[Design]]
+- [[Style Guide]]
+- [[Coding Standards]]
+- [[Aesthetics]]
 
-![lol](https://img.devrant.com/devrant/rant/r_1840117_3JUPn.jpg)
-
-## Pages ##
- - [[Aesthetics]]
- - [[Design]]
- - [[Coding Standards]]
- - [[Style Guide]]
-
-# header 1 #
-## header 2 ##
-
-- art
-> code
